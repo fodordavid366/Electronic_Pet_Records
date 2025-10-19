@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "Mancs Tár",
+    "slug": "ENYHK",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/logo.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yourcompany.enyhk",
+      "infoPlist": {
+        "UIBackgroundModes": [
+          "remote-notification"
+        ]
+      }
+    },
+    "android": {
+      "package": "com.yourcompany.enyhk",
+      "versionCode": 1,
+      "permissions": [
+        "NOTIFICATIONS"
+      ],
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/logo.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "api": {
+        "baseUrl": "https://la.stud.vts.su.ac.rs/elektronikusNyilvantartasHaziKedvencekrol/api"
+      },
+      "eas": {
+        "projectId": "3b5ad008-4b31-434c-ab14-8a1581bfa070"
+      }
+    }
+  }
+}

@@ -1,0 +1,334 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    font-weight: bold;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+
+h1{
+    font-family: "Lato", sans-serif;
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 48px;
+}
+
+.header{
+    position: relative;
+    text-align: center;
+    background: linear-gradient(
+    60deg,
+    rgb(52, 129, 187) 0%,
+    rgba(0, 172, 193, 1) 100%
+    );
+}
+
+.inner-header{
+    height: 65vh;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.flex{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.waves{
+    width: 100%;
+    height: 15vh;
+    margin-bottom: -7px;
+}
+
+.content{
+    position: relative;
+    height: 20vh;
+    text-align: center;
+    background-color: #FFFFFF;
+}
+
+.parallax> use{
+    animation: move-forever 25s cubic-bezier(0.55, 0.5, 0.45, 0.5) infinite;
+}
+
+.parallax>use:nth-child(1){
+    animation-delay: -2s;
+    animation-duration: 7s;
+}
+
+.parallax>use:nth-child(2){
+    animation-delay: -3s;
+    animation-duration: 10s;
+}
+
+.parallax>use:nth-child(3){
+    animation-delay: -4s;
+    animation-duration: 13s;
+}
+
+.parallax>use:nth-child(4){
+    animation-delay: -5s;
+    animation-duration: 20s;
+}
+
+@keyframes move-forever {
+    0%{
+        transform: translate3d(-90px, 0, 0);
+    }
+    100%{
+        transform: translate3d(85px, 0, 0);
+    }
+}
+
+.rounded-pill {
+    border: 2px solid #5582cc;
+    font-family: 'Poppins', sans-serif;
+    font-weight: bold;
+    color: #5582CC;
+    padding: 12px;
+}
+
+/*PAWS*/
+.paw-container {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    gap: 20px;
+    pointer-events: none;
+}
+
+.paw {
+    width: 50px;
+    height: 50px;
+    background-image: url('../images/paw.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+}
+
+.paw-a { left: 50%; top: 100%; }
+.paw-b { left: 40%; top: 150%; }
+.paw-c { left: 70%; top: 20px; }
+.paw-d { left: 80%; top: 60px; }
+
+
+/*SECTION 2*/
+#section2 {
+    position: relative;
+    height: 75vh;
+    background: linear-gradient(180deg,rgba(110, 183, 159, 1) 0%, rgba(84, 140, 120, 1) 50%, rgba(65, 106, 92, 1) 100%);
+    overflow: hidden;
+}
+
+.center-image {
+    max-width: 300px;
+    max-height: 300px;
+    z-index: 1;
+}
+
+/*BUTTONS*/
+.side-buttons {
+    position: absolute;
+    top: 50%;
+    width: 100px;
+    height: 200px;
+    transform: translateY(-50%);
+}
+.left-buttons {
+    left: 0;
+}
+.right-buttons {
+    right: 0;
+}
+.side-buttons button {
+    position: absolute;
+    width: 90px;
+    height: 90px;
+    border-radius: 90px;
+    border: none;
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+}
+
+/* Félkör elhelyezés 3 gombra: 0°, 45°, 90° például */
+
+/* Bal oldalon: félkör ív felfelé */
+.left-buttons button:nth-child(1) {
+    top: 30%;
+    left: 100%;
+    transform: translate(150%, -50%) rotate(0deg) translate(80px) rotate(0deg);
+}
+.left-buttons button:nth-child(2) {
+    top: 50%;
+    left: 100%;
+    transform: translate(120%, -40%) rotate(45deg) translate(80px) rotate(-45deg);
+}
+.left-buttons button:nth-child(3) {
+    top: 70%;
+    left: 100%;
+    transform: translate(250%, 9%) rotate(90deg) translate(80px) rotate(-90deg);
+}
+
+/* Jobb oldalon: félkör ív lefelé */
+.right-buttons button:nth-child(1) {
+    top: 0;
+    left: 50%;
+    transform: translate(-290%, 15%) rotate(180deg) translate(80px) rotate(-180deg);
+}
+.right-buttons button:nth-child(2) {
+    top: 0;
+    left: 50%;
+    transform: translate(-240%, 60%) rotate(135deg) translate(80px) rotate(-135deg);
+}
+.right-buttons button:nth-child(3) {
+    top: 0;
+    left: 50%;
+    transform: translate(-380%, 165%) rotate(90deg) translate(80px) rotate(-90deg);
+}
+
+/*FOOTER*/
+
+.social-icons {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.social-icon-link {
+    font-size: 32px;
+    color: #333;
+    transition: color 0.3s ease, transform 0.3s ease;
+    text-decoration: none;
+}
+
+.social-icon-link:hover {
+    color: #0d6efd;
+    transform: scale(1.2);
+}
+
+/*Custom block*/
+.custom-block {
+    border-radius: 20px;
+    position: relative;
+    overflow: hidden;
+    padding: 30px 20px;
+}
+
+.custom-block-bg {
+    background: #FFFFFF;
+}
+
+.custom-block-date-wrap {
+    background-color: #81B29A;
+    border-radius: 20px;
+    text-align: center;
+    padding: 20px 30px;
+}
+
+.custom-block-date {
+    font-size: 42px;
+}
+
+.custom-block-image-wrap {
+    border-radius: 20px;
+    position: relative;
+    overflow: hidden;
+}
+
+.custom-block-image-wrap:hover .custom-block-image {
+    transform: scale(1.2);
+}
+
+.custom-block-image-wrap:hover .custom-block-icon {
+    opacity: 1;
+}
+
+.custom-block-image {
+    transition: all 0.3s;
+}
+
+.custom-block-image-wrap .custom-block-date-wrap,
+.custom-block-image-wrap .custom-btn-wrap {
+    position: absolute;
+    bottom: 0;
+}
+
+.custom-block-image-wrap .custom-block-date-wrap {
+    border-radius: 0;
+    left: 0;
+    width: 50%;
+    padding: 12px 20px;
+}
+
+.custom-block-image-wrap .custom-btn-wrap {
+    right: 0;
+    width: 50%;
+}
+
+.custom-block-image-wrap .custom-btn  {
+    border-radius: 0;
+    display: block;
+    padding: 15px 20px;
+}
+
+.custom-block-info {
+    padding-top: 10px;
+}
+
+.custom-block-image-wrap + .custom-block-info {
+    padding-top: 20px;
+}
+
+.custom-block-span {
+    color: #3D405B;
+    font-weight: 700;
+    min-width: 110px;
+    margin-right: 10px;
+}
+
+.custom-block-icon {
+    background: #F2CC8F;
+    border-radius: 100px;
+    color: #FFFFFF;
+    width: 60px;
+    height: 60px;
+    line-height: 60px;
+    text-align: center;
+    font-size: 28PX;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    opacity: 0;
+    transition: all 0.5s;
+}
+
+.custom-block-icon:hover {
+    background: #E07A5F;
+    color: #FFFFFF;
+}
+
+.events-section{
+    background: #e8cda9;
+}
+
+.navbar-brand-image {
+    width: 48px;
+    height: 48px;
+}
+
+
